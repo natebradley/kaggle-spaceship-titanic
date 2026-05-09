@@ -6,3 +6,10 @@ data/raw/*.zip
 kaggle.json
 .env
 .env.*
+
+# Local Kaggle data files
+data/raw/*.csv
+data/raw/*.zip
+
+# Local Codex/assistant workspace metadata
+.codex/
