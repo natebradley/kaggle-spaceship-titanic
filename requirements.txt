@@ -1,0 +1,7 @@
+kaggle
+pandas
+numpy
+matplotlib
+scikit-learn
+jupyter
+ipykernel
