@@ -10,6 +10,7 @@ kaggle.json
 # Local Kaggle data files
 data/raw/*.csv
 data/raw/*.zip
+data/processed/*.csv
 
 # Local Codex/assistant workspace metadata
 .codex/
