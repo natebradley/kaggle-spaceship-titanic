@@ -17,3 +17,7 @@ data/processed/*.csv
 
 # Local Codex/assistant workspace metadata
 .codex/
+
+# Local Codex/assistant workspace metadata
+.codex
+.codex/
