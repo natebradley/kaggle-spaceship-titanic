@@ -1,0 +1,5 @@
+model_name,best_params,best_cv_accuracy,validation_accuracy,validation_roc_auc,elapsed_minutes
+Random Forest,"{'model__n_estimators': 100, 'model__min_samples_leaf': 1, 'model__max_features': 'sqrt', 'model__max_depth': None}",0.7914869140063273,0.7964347326049454,0.8891053826251211,0.8745798745165909
+Gradient Boosting,"{'model__n_estimators': 100, 'model__max_depth': 3, 'model__learning_rate': 0.1}",0.7985332182916306,0.7952846463484762,0.900962713693868,7.802672624399929
+Logistic Regression,"{'model__C': 1.0, 'model__max_iter': 1000, 'model__solver': 'lbfgs'}",0.7916307161345988,0.7935595169637722,0.8852375963639635,0.537920759416617
+Extra Trees,"{'model__n_estimators': 100, 'model__min_samples_leaf': 1, 'model__max_features': 'sqrt', 'model__max_depth': None}",0.7812769628990509,0.7768832662449684,0.879058926861273,1.7268190633333385
